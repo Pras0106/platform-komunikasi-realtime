@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Elixir / Phoenix (realtime-chat-phoenix)
+realtime-chat-phoenix/_build/
+realtime-chat-phoenix/deps/
+realtime-chat-phoenix/erl_crash.dump
+realtime-chat-phoenix/*.ez
+realtime-chat-phoenix/.elixir_ls/
+realtime-chat-phoenix/priv/static/
+
+# Ruby on Rails (pm-billing-rails)
+pm-billing-rails/log/*
+!pm-billing-rails/log/.keep
+pm-billing-rails/tmp/*
+!pm-billing-rails/tmp/.keep
+pm-billing-rails/storage/*
+pm-billing-rails/vendor/bundle/
+pm-billing-rails/.bundle/
+pm-billing-rails/config/master.key
+pm-billing-rails/config/credentials/*.key
+
+# TypeScript / React / Vite (workspace-ui-ts)
+workspace-ui-ts/node_modules/
+workspace-ui-ts/dist/
+workspace-ui-ts/dist-ssr/
+workspace-ui-ts/*.local
+
+# Docker volumes / local dumps
+postgres_data/
+*.sql.gz
