@@ -2,6 +2,13 @@
 
 Monorepo terintegrasi (mirip gabungan **Slack + Linear + Notion**) yang menggabungkan ketahanan koneksi **Erlang/OTP (BEAM) & Elixir Phoenix**, manajemen proyek/tiket & billing **Ruby on Rails**, UI kolaboratif **TypeScript + React + Tailwind CSS**, dan **PostgreSQL 16**.
 
+## Demonstrasi
+
+
+https://github.com/user-attachments/assets/6c08208c-584f-4e5b-a082-4f58153f90d1
+
+
+
 ---
 
 ## Arsitektur Ekosistem
